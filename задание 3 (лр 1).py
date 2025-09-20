@@ -1,0 +1,28 @@
+from copy import deepcopy
+
+nb =  [3, 5, 7, 2]
+nb.append (4)
+print (nb)
+nb.insert ( 2, 10)
+print (nb)
+nb.extend ([1, 1, 1])
+print (nb)
+nb.remove  (7)
+print (nb)
+nb.pop (-1)
+print (nb)
+nb.sort ()
+print (nb)
+nb.reverse ()
+print (nb)
+a=nb.count (2)
+print (nb)
+b=nb.index (1)
+print (nb, a, b)
+c =nb.copy()
+print (c)
+d = deepcopy(nb)
+print (nb)
+nb.clear ()
+print (nb)
+
